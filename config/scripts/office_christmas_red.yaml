@@ -1,0 +1,14 @@
+office_christmas_red:
+  alias: 'Office Christmas Red'
+  description: 'Sets Office Left and Office Right Hue bulbs to Christmas red (#B3000C) at 50% brightness.'
+  icon: mdi:pine-tree
+  sequence:
+    - service: light.turn_on
+      target:
+        entity_id:
+          - light.office_left
+          - light.office_right
+      data:
+        rgb_color: [179, 0, 12]
+        brightness_pct: 50
+  mode: single

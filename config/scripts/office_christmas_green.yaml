@@ -1,0 +1,14 @@
+office_christmas_green:
+  alias: 'Office Christmas Green'
+  description: 'Sets Office Left and Office Right Hue bulbs to Christmas green (#00873E) at full brightness.'
+  icon: mdi:pine-tree
+  sequence:
+    - service: light.turn_on
+      target:
+        entity_id:
+          - light.office_left
+          - light.office_right
+      data:
+        rgb_color: [0, 135, 62]
+        brightness_pct: 100
+  mode: single
