@@ -1,11 +1,13 @@
 nursery_bedtime:
   alias: 'Nursery Bedtime'
-  description: 'Activates Hue bedtime scene and turns off overhead.'
+  description: 'Activates Hue bedtime scene and sets overhead to 1%.'
   sequence:
     - service: scene.turn_on
       target:
         entity_id: scene.hue_nursery_bedtime
-    - service: light.turn_off
+    - service: light.turn_on
       target:
         entity_id: light.nursery_overhead
+      data:
+        brightness_pct: 1
   mode: single
